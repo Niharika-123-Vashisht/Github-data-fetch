@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #e6e6e6;
+    font-family: Arial, sans-serif;
+}
+
+.card{
+    width: 350px;
+    background-color: #ffffff;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #bdbdbd;
+    border-radius: 8px;
+}
+
+img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 2px solid #808080;
+    margin-bottom: 15px;
+}
+
+h2{
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+p{
+    color: #555555;
+    margin: 10px 0;
+}
+
+h3{
+    color: #333333;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    background-color: #f0f0f0;
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 5px;
+}
